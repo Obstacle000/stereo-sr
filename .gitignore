@@ -1,0 +1,17 @@
+# Python / Conda environment
+env/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Full datasets (too large for GitHub; sample test pairs are in sample_data/)
+data/
+Flickr1024/
+data_stereo_flow/
+
+# Intermediate / smoke test checkpoints
+checkpoints/smoke_test/
+checkpoints/*/last.pth
